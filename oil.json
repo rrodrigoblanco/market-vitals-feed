@@ -2,17 +2,17 @@
   "feed": "oil",
   "schema_version": 1,
   "story_version": 3,
-  "summary": "As of December 1, 2026, Brent crude, the main global oil benchmark, is 89.32 dollars a barrel on the latest daily futures price, down 0.06 percent over five trading days, and US WTI crude is 83.75 dollars a barrel, up 4.47 percent over five trading days. The price gap between oil for delivery soon and oil for delivery next year is not in this file, because that later contract could not be read from a free source, and the heating-oil crack versus Brent is 63.61 dollars a barrel. US commercial crude stocks were 418.91 million barrels in the week of November 20, 2026, the 30-year yield is 5.33 percent as of November 27, 2026, the 5-year breakeven is 2.17 percent as of November 30, 2026, and the alert is off, because it turns on only when Brent is up more than 5 percent over five trading days and the 30-year Treasury yield is also higher than it was five trading days earlier.",
+  "summary": "As of December 1, 2026, Brent crude, the main global oil benchmark, is 91.82 dollars a barrel on the latest daily futures price, up 2.74 percent over five trading days, and US WTI crude is 86.14 dollars a barrel, up 7.45 percent over five trading days. Near-term WTI costs more than WTI for delivery about a year later, so buyers are paying up for barrels today, and the heating-oil crack versus Brent is 65.41 dollars a barrel. US commercial crude stocks were 418.91 million barrels in the week of November 20, 2026, the 30-year yield is 5.31 percent as of November 30, 2026, the 5-year breakeven is 2.17 percent as of November 30, 2026, and the alert is off, because it turns on only when Brent is up more than 5 percent over five trading days and the 30-year Treasury yield is also higher than it was five trading days earlier.",
   "what_would_change_this": "The alert would turn on if Brent rose by more than 5 percent over five trading days and the 30-year Treasury yield was higher than it was five trading days earlier.",
   "official_as_of": {
     "DCOILBRENTEU": "2026-11-24",
     "DCOILWTICO": "2026-11-24",
     "DHOILNYH": "2026-11-24",
-    "DGS30": "2026-11-27",
+    "DGS30": "2026-11-30",
     "T5YIE": "2026-11-30",
     "EIA_COMMERCIAL_CRUDE": "2026-11-20"
   },
-  "generated_at": "2026-12-01T05:19:18Z",
+  "generated_at": "2026-12-02T00:44:24Z",
   "run_date": "2026-12-01",
   "run_timezone": "America/New_York",
   "description": "Oil tracker. Front-month futures come from Yahoo when available. EIA spot prices come from FRED and lag. Inventories come from EIA.",
@@ -43,10 +43,10 @@
     "name": "Brent",
     "headline": "futures",
     "futures": {
-      "value": 89.32,
+      "value": 91.82,
       "unit": "usd_per_bbl",
       "as_of": "2026-12-01",
-      "quoted_at": "2026-12-01T05:04:48Z",
+      "quoted_at": "2026-12-02T00:34:04Z",
       "symbol": "BZ=F",
       "contract_name": "Brent Crude Oil Last Day Financ",
       "price_type": "latest_daily_bar",
@@ -56,36 +56,36 @@
       "source": "Yahoo Finance daily bar",
       "note": "Latest trade on Yahoo's daily bar for the front-month future. This is newer than the FRED spot, and it is not an exchange settlement. Crude trades most of the day, so a bar dated today can still change until the session ends.",
       "change_1d": {
-        "value": -6.34,
+        "value": -3.84,
         "unit": "usd_per_bbl",
-        "pct": -6.63,
+        "pct": -4.01,
         "pct_unit": "percent",
         "from_date": "2026-11-30",
         "to_date": "2026-12-01",
         "from_value": 95.66,
-        "to_value": 89.32,
+        "to_value": 91.82,
         "observations_back": 1
       },
       "change_5d": {
-        "value": -0.05,
+        "value": 2.45,
         "unit": "usd_per_bbl",
-        "pct": -0.06,
+        "pct": 2.74,
         "pct_unit": "percent",
         "from_date": "2026-11-23",
         "to_date": "2026-12-01",
         "from_value": 89.37,
-        "to_value": 89.32,
+        "to_value": 91.82,
         "observations_back": 5
       },
       "change_20d": {
-        "value": -15.45,
+        "value": -12.95,
         "unit": "usd_per_bbl",
-        "pct": -14.75,
+        "pct": -12.36,
         "pct_unit": "percent",
         "from_date": "2026-11-02",
         "to_date": "2026-12-01",
         "from_value": 104.77,
-        "to_value": 89.32,
+        "to_value": 91.82,
         "observations_back": 20
       }
     },
@@ -132,42 +132,42 @@
         "observations_back": 20
       }
     },
-    "value": 89.32,
+    "value": 91.82,
     "unit": "usd_per_bbl",
     "as_of": "2026-12-01",
     "stale": false,
     "source": "Yahoo Finance daily bar",
     "change_1d": {
-      "value": -6.34,
+      "value": -3.84,
       "unit": "usd_per_bbl",
-      "pct": -6.63,
+      "pct": -4.01,
       "pct_unit": "percent",
       "from_date": "2026-11-30",
       "to_date": "2026-12-01",
       "from_value": 95.66,
-      "to_value": 89.32,
+      "to_value": 91.82,
       "observations_back": 1
     },
     "change_5d": {
-      "value": -0.05,
+      "value": 2.45,
       "unit": "usd_per_bbl",
-      "pct": -0.06,
+      "pct": 2.74,
       "pct_unit": "percent",
       "from_date": "2026-11-23",
       "to_date": "2026-12-01",
       "from_value": 89.37,
-      "to_value": 89.32,
+      "to_value": 91.82,
       "observations_back": 5
     },
     "change_20d": {
-      "value": -15.45,
+      "value": -12.95,
       "unit": "usd_per_bbl",
-      "pct": -14.75,
+      "pct": -12.36,
       "pct_unit": "percent",
       "from_date": "2026-11-02",
       "to_date": "2026-12-01",
       "from_value": 104.77,
-      "to_value": 89.32,
+      "to_value": 91.82,
       "observations_back": 20
     },
     "note": "The headline is the front-month future when Yahoo answers, because it is fresher. The spot beside it is the EIA daily price from FRED. They are different instruments, so the levels will not match."
@@ -176,10 +176,10 @@
     "name": "WTI",
     "headline": "futures",
     "futures": {
-      "value": 83.75,
+      "value": 86.14,
       "unit": "usd_per_bbl",
       "as_of": "2026-12-01",
-      "quoted_at": "2026-12-01T05:09:06Z",
+      "quoted_at": "2026-12-02T00:34:15Z",
       "symbol": "CL=F",
       "contract_name": "Crude Oil Jan 27",
       "price_type": "latest_daily_bar",
@@ -189,36 +189,36 @@
       "source": "Yahoo Finance daily bar",
       "note": "Latest trade on Yahoo's daily bar for the front-month future. This is newer than the FRED spot, and it is not an exchange settlement. Crude trades most of the day, so a bar dated today can still change until the session ends.",
       "change_1d": {
-        "value": 1.35,
+        "value": 3.74,
         "unit": "usd_per_bbl",
-        "pct": 1.64,
+        "pct": 4.54,
         "pct_unit": "percent",
         "from_date": "2026-11-30",
         "to_date": "2026-12-01",
         "from_value": 82.4,
-        "to_value": 83.75,
+        "to_value": 86.14,
         "observations_back": 1
       },
       "change_5d": {
-        "value": 3.58,
+        "value": 5.97,
         "unit": "usd_per_bbl",
-        "pct": 4.47,
+        "pct": 7.45,
         "pct_unit": "percent",
         "from_date": "2026-11-23",
         "to_date": "2026-12-01",
         "from_value": 80.17,
-        "to_value": 83.75,
+        "to_value": 86.14,
         "observations_back": 5
       },
       "change_20d": {
-        "value": -12.71,
+        "value": -10.32,
         "unit": "usd_per_bbl",
-        "pct": -13.18,
+        "pct": -10.7,
         "pct_unit": "percent",
         "from_date": "2026-11-02",
         "to_date": "2026-12-01",
         "from_value": 96.46,
-        "to_value": 83.75,
+        "to_value": 86.14,
         "observations_back": 20
       }
     },
@@ -265,82 +265,82 @@
         "observations_back": 20
       }
     },
-    "value": 83.75,
+    "value": 86.14,
     "unit": "usd_per_bbl",
     "as_of": "2026-12-01",
     "stale": false,
     "source": "Yahoo Finance daily bar",
     "change_1d": {
-      "value": 1.35,
+      "value": 3.74,
       "unit": "usd_per_bbl",
-      "pct": 1.64,
+      "pct": 4.54,
       "pct_unit": "percent",
       "from_date": "2026-11-30",
       "to_date": "2026-12-01",
       "from_value": 82.4,
-      "to_value": 83.75,
+      "to_value": 86.14,
       "observations_back": 1
     },
     "change_5d": {
-      "value": 3.58,
+      "value": 5.97,
       "unit": "usd_per_bbl",
-      "pct": 4.47,
+      "pct": 7.45,
       "pct_unit": "percent",
       "from_date": "2026-11-23",
       "to_date": "2026-12-01",
       "from_value": 80.17,
-      "to_value": 83.75,
+      "to_value": 86.14,
       "observations_back": 5
     },
     "change_20d": {
-      "value": -12.71,
+      "value": -10.32,
       "unit": "usd_per_bbl",
-      "pct": -13.18,
+      "pct": -10.7,
       "pct_unit": "percent",
       "from_date": "2026-11-02",
       "to_date": "2026-12-01",
       "from_value": 96.46,
-      "to_value": 83.75,
+      "to_value": 86.14,
       "observations_back": 20
     },
     "note": "The headline is the front-month future when Yahoo answers, because it is fresher. The spot beside it is the EIA daily price from FRED. They are different instruments, so the levels will not match."
   },
   "brent_wti_spread": {
-    "value": 5.57,
+    "value": 5.68,
     "unit": "usd_per_bbl",
     "as_of": "2026-12-01",
     "definition": "Brent minus WTI on the latest date where both have a real print. The two prices are not mixed across days.",
     "change_1d": {
-      "value": -7.69,
+      "value": -7.58,
       "unit": "usd_per_bbl",
-      "pct": -57.99,
+      "pct": -57.16,
       "pct_unit": "percent",
       "from_date": "2026-11-30",
       "to_date": "2026-12-01",
       "from_value": 13.26,
-      "to_value": 5.57,
+      "to_value": 5.68,
       "observations_back": 1
     },
     "change_5d": {
-      "value": -3.63,
+      "value": -3.52,
       "unit": "usd_per_bbl",
-      "pct": -39.46,
+      "pct": -38.26,
       "pct_unit": "percent",
       "from_date": "2026-11-23",
       "to_date": "2026-12-01",
       "from_value": 9.2,
-      "to_value": 5.57,
+      "to_value": 5.68,
       "observations_back": 5
     },
     "change_20d": {
-      "value": -2.74,
+      "value": -2.63,
       "unit": "usd_per_bbl",
-      "pct": -32.97,
+      "pct": -31.65,
       "pct_unit": "percent",
       "from_date": "2026-11-02",
       "to_date": "2026-12-01",
       "from_value": 8.31,
-      "to_value": 5.57,
+      "to_value": 5.68,
       "observations_back": 20
     },
     "source": "Yahoo Finance front-month futures"
@@ -387,12 +387,35 @@
     "label": "Brent spot minus WTI spot"
   },
   "curve": {
-    "available": false,
-    "primary": null,
+    "available": true,
+    "primary": "wti",
     "wti": {
-      "available": false,
+      "available": true,
       "name": "WTI",
-      "reason": "Front month is dated 2026-12-01 and CLF28.NYM is dated 2026-11-30. The curve is omitted rather than mixing days."
+      "front": {
+        "symbol": "CL=F",
+        "contract": "CLF27.NYM",
+        "contract_month": "2027-01",
+        "value": 86.14,
+        "unit": "usd_per_bbl",
+        "as_of": "2026-12-01"
+      },
+      "deferred": {
+        "symbol": "CLF28.NYM",
+        "contract_month": "2028-01",
+        "tenor_months": 12,
+        "value": 72.98,
+        "unit": "usd_per_bbl",
+        "as_of": "2026-12-01"
+      },
+      "front_minus_deferred": {
+        "value": 13.16,
+        "unit": "usd_per_bbl"
+      },
+      "shape": "backwardation",
+      "shape_plain_english": "Front month is above the later month. Near-term oil is priced richer than oil for later delivery.",
+      "source": "Yahoo Finance",
+      "price_type": "latest_daily_bar"
     },
     "brent": {
       "available": false,
@@ -406,24 +429,24 @@
       "available": true,
       "label": "NYMEX heating oil front month minus Brent front month",
       "plain_english": "A diesel proxy. NYMEX heating oil (HO) is the NY Harbor ultra-low-sulfur diesel future, quoted in dollars per gallon. Multiply by 42 to get dollars per barrel, then subtract Brent.",
-      "value": 63.61,
+      "value": 65.41,
       "unit": "usd_per_bbl",
       "as_of": "2026-12-01",
-      "heating_oil_usd_per_gal": 3.6413,
-      "brent_usd_per_bbl": 89.32,
+      "heating_oil_usd_per_gal": 3.7435,
+      "brent_usd_per_bbl": 91.82,
       "formula": "heating_oil_usd_per_gal * 42 - brent_usd_per_bbl",
       "source": "Yahoo Finance HO=F and BZ=F",
       "price_type": "latest_daily_bar",
       "symbol_heating_oil": "HO=F",
       "change_5d": {
-        "value": -2.32,
+        "value": -0.52,
         "unit": "usd_per_bbl",
-        "pct": -3.52,
+        "pct": -0.79,
         "pct_unit": "percent",
         "from_date": "2026-11-23",
         "to_date": "2026-12-01",
         "from_value": 65.93,
-        "to_value": 63.61,
+        "to_value": 65.41,
         "observations_back": 5
       }
     },
@@ -485,35 +508,35 @@
       "fred_id": "DGS30",
       "name": "30-year Treasury yield",
       "plain_english": "The 30-year Treasury yield. An oil spike that arrives with a higher long rate is the alert case.",
-      "value": 5.33,
+      "value": 5.31,
       "unit": "percent",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "stale": false,
-      "business_days_old": 2,
+      "business_days_old": 1,
       "change_5d": {
-        "value": -0.07,
+        "value": 0.0,
         "unit": "percentage_points",
         "change_bp": {
-          "value": -7,
+          "value": 0,
           "unit": "bp"
         },
-        "from_date": "2026-11-19",
-        "to_date": "2026-11-27",
-        "from_value": 5.4,
-        "to_value": 5.33,
+        "from_date": "2026-11-20",
+        "to_date": "2026-11-30",
+        "from_value": 5.31,
+        "to_value": 5.31,
         "observations_back": 5
       },
       "change_20d": {
-        "value": -0.04,
+        "value": -0.01,
         "unit": "percentage_points",
         "change_bp": {
-          "value": -4,
+          "value": -1,
           "unit": "bp"
         },
-        "from_date": "2026-10-28",
-        "to_date": "2026-11-27",
-        "from_value": 5.37,
-        "to_value": 5.33,
+        "from_date": "2026-10-29",
+        "to_date": "2026-11-30",
+        "from_value": 5.32,
+        "to_value": 5.31,
         "observations_back": 20
       },
       "source": "FRED DGS30"
@@ -559,29 +582,29 @@
   },
   "alert": {
     "flag": false,
-    "plain_english": "No alert. Brent's 5-day move is -0.06 percent and the 30-year yield's 5-day move is -0.07 percentage points. Both legs have to clear the rule.",
+    "plain_english": "No alert. Brent's 5-day move is 2.74 percent and the 30-year yield's 5-day move is 0.0 percentage points. Both legs have to clear the rule.",
     "rule": "Alert when Brent is up more than 5 percent over 5 trading observations and the 30-year Treasury yield is higher over its own 5 trading observations. The two windows can end on different days. Each date is printed below.",
     "thresholds": {
       "brent_5d_percent_greater_than": 5.0,
       "dgs30_5d_change_percentage_points_greater_than": 0.0
     },
     "brent_5d_pct": {
-      "value": -0.06,
+      "value": 2.74,
       "unit": "percent",
       "from_date": "2026-11-23",
       "to_date": "2026-12-01"
     },
     "dgs30_5d_change": {
-      "value": -0.07,
+      "value": 0.0,
       "unit": "percentage_points",
       "change_bp": {
-        "value": -7,
+        "value": 0,
         "unit": "bp"
       },
-      "from_date": "2026-11-19",
-      "to_date": "2026-11-27",
-      "from_value": 5.4,
-      "to_value": 5.33,
+      "from_date": "2026-11-20",
+      "to_date": "2026-11-30",
+      "from_value": 5.31,
+      "to_value": 5.31,
       "observations_back": 5
     },
     "brent_leg": false,
@@ -1424,9 +1447,9 @@
     },
     {
       "date": "2026-12-01",
-      "brent": 89.32,
-      "wti": 83.75,
-      "brent_wti": 5.57
+      "brent": 91.82,
+      "wti": 86.14,
+      "brent_wti": 5.68
     }
   ],
   "history_source": "yahoo_front_month",
