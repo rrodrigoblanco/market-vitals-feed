@@ -1,101 +1,100 @@
 {
   "story_version": 3,
-  "summary": "As of December 10, 2026, junk-bond spreads are 3.76 percentage points, +0.28 percentage points over five trading days, and the junk-versus-safe gap is 2.79 percentage points. VIX is 26.23 and the 3-month VIX is 25.83, so near-term fear is above the 3-month reading. The Nasdaq-100 is -16.7 percent from its trailing high, semiconductors are -21.6 percent versus their 200-day average, and 57 percent of the 30-name list is above its own 200-day average.",
+  "summary": "As of December 11, 2026, junk-bond spreads are 3.80 percentage points, +0.25 percentage points over five trading days, and the junk-versus-safe gap is 2.81 percentage points. VIX is 23.25 and the 3-month VIX is 24.22, so near-term fear is below the 3-month reading. The Nasdaq-100 is -15.7 percent from its trailing high, semiconductors are -19.0 percent versus their 200-day average, and 53 percent of the 30-name list is above its own 200-day average.",
   "what_would_change_this": "The headline would leave risk-on if junk spreads reached 4.50 percentage points, near-term volatility rose above the 3-month reading by more than half a point, or the Nasdaq-100 fell more than 10 percent below its trailing high.",
-  "what_the_tape_is_saying": "As of December 10, 2026, junk-bond spreads are 3.76 percentage points and are up 0.28 percentage points over five trading days. Investment-grade spreads are up 0.04 percentage points over those same five trading days. The CCC-minus-BB gap is 11.54 percentage points. Of the 0.13 percentage-point move in the all-in junk yield, 0.28 was the credit spread and 0.15 was Treasury rates. The 10-year yield is 4.93 percent as of December 10, 2026 and the 30-year is 5.30 percent as of December 10, 2026, a gap of 0.37 percentage points. Brent is 82.74 dollars a barrel as of December 11, 2026 (-9.70 percent over five trading days), and the curve is an unpublished curve shape. The 5-year inflation breakeven is 2.09 percent as of December 11, 2026, down 0.03 percentage points over five observations. The 10-year real yield is 2.80 percent as of December 10, 2026. The broad dollar index is 124.59 as of December 4, 2026, +3.19 index points over 20 observations. VIX is 26.23 as of December 10, 2026. The Fed balance sheet is 6.74 trillion dollars as of December 9, 2026, down 16 billion dollars over the latest four weekly observations. Reserve balances are 2.99 trillion dollars as of December 9, 2026, up 32 billion dollars over the latest four weekly observations. Overnight reverse repo is 0.376 billion dollars as of December 11, 2026, down 0.31 billion over the latest four observations.",
+  "what_the_tape_is_saying": "As of December 11, 2026, junk-bond spreads are 3.80 percentage points and are up 0.25 percentage points over five trading days. Investment-grade spreads are up 0.05 percentage points over those same five trading days. The CCC-minus-BB gap is 11.50 percentage points. Of the 0.16 percentage-point move in the all-in junk yield, 0.25 was the credit spread and 0.09 was Treasury rates. The 10-year yield is 4.88 percent as of December 11, 2026 and the 30-year is 5.26 percent as of December 11, 2026, a gap of 0.38 percentage points. Brent is 82.91 dollars a barrel as of December 15, 2026 (-8.64 percent over five trading days), and the curve is an unpublished curve shape. The 5-year inflation breakeven is 2.07 percent as of December 14, 2026, down 0.04 percentage points over five observations. The 10-year real yield is 2.79 percent as of December 11, 2026. The broad dollar index is 125.16 as of December 11, 2026, +2.62 index points over 20 observations. VIX is 23.25 as of December 11, 2026. The Fed balance sheet is 6.74 trillion dollars as of December 9, 2026, down 16 billion dollars over the latest four weekly observations. Reserve balances are 2.99 trillion dollars as of December 9, 2026, up 32 billion dollars over the latest four weekly observations. Overnight reverse repo is 0.329 billion dollars as of December 14, 2026, down 0.152 billion over the latest four observations.",
   "official_as_of": {
-    "HY_OAS": "2026-12-10",
-    "VIX": "2026-12-10",
-    "QQQ": "2026-12-10",
-    "BAMLH0A0HYM2": "2026-12-10",
-    "BAMLC0A0CM": "2026-12-10",
-    "BAMLH0A1HYBB": "2026-12-10",
-    "BAMLH0A3HYC": "2026-12-10",
-    "VIXCLS": "2026-12-10",
-    "VXVCLS": "2026-12-10"
+    "HY_OAS": "2026-12-11",
+    "VIX": "2026-12-11",
+    "QQQ": "2026-12-11",
+    "BAMLH0A0HYM2": "2026-12-11",
+    "BAMLC0A0CM": "2026-12-11",
+    "BAMLH0A1HYBB": "2026-12-11",
+    "BAMLH0A3HYC": "2026-12-11",
+    "VIXCLS": "2026-12-11",
+    "VXVCLS": "2026-12-11"
   },
   "macro": {
-    "updatedAt": "2026-12-11T22:45:20.857894+00:00",
+    "updatedAt": "2026-12-15T09:14:09.853810+00:00",
     "regime": "GROWTH SCARE",
     "risk_lr": 0.5,
-    "headline": "GROWTH SCARE — 3 red, 2 watch",
+    "headline": "GROWTH SCARE — 2 red, 3 watch",
     "advice": "This is an equity drawdown with credit still open. Trim into strength and do not assume it is only a dip.",
     "signals": [
       {
         "signal": "Credit (HY OAS)",
-        "value": "376 bps",
+        "value": "380 bps",
         "grade": "watch",
         "reason": "Junk-bond spreads are no longer low.",
         "trend": "worsening ↑"
       },
       {
         "signal": "Credit speed (5-day)",
-        "value": "+28 bps",
-        "grade": "red",
+        "value": "+25 bps",
+        "grade": "watch",
         "reason": "Credit is widening — watch pace.",
         "trend": "worsening ↑"
       },
       {
         "signal": "Contagion (HY-IG)",
-        "value": "279 bps",
+        "value": "281 bps",
         "grade": "green",
         "reason": "Junk-vs-safe gap normal — not spreading.",
         "trend": "worsening ↑"
       },
       {
         "signal": "Volatility shape",
-        "value": "slope 0.4",
-        "grade": "watch",
-        "reason": "Near-term fear is above the 3-month reading.",
-        "trend": "worsening ↑"
+        "value": "slope -1.0",
+        "grade": "green",
+        "reason": "Near-term fear below 3-month — calm.",
+        "trend": "improving ↓"
       },
       {
         "signal": "Nasdaq drawdown",
-        "value": "-16.7%",
+        "value": "-15.7%",
         "grade": "red",
         "reason": "Nasdaq is off its high.",
         "trend": "worsening ↑"
       },
       {
         "signal": "Breadth",
-        "value": "57%",
-        "grade": "green",
-        "reason": "57% of the 30-name list is above its own 200-day average.",
+        "value": "53%",
+        "grade": "watch",
+        "reason": "53% of the 30-name list is above its own 200-day average.",
         "trend": "worsening ↑"
       },
       {
         "signal": "Semis vs trend",
-        "value": "-22%",
+        "value": "-19%",
         "grade": "red",
         "reason": "Semis are below their 200-day average.",
         "trend": "worsening ↑"
       }
     ],
     "raw": {
-      "hy_oas": 376,
-      "hy_ig": 279,
-      "vix_slope": 0.4,
-      "qqq_dd": -0.167,
-      "breadth": 0.567,
-      "smh_vs_200dma": -0.216
+      "hy_oas": 380,
+      "hy_ig": 281,
+      "vix_slope": -0.97,
+      "qqq_dd": -0.157,
+      "breadth": 0.533,
+      "smh_vs_200dma": -0.19
     },
     "alerts": [
-      "Credit speed (5-day) is RED",
       "Nasdaq drawdown is RED",
       "Semis vs trend is RED"
     ],
     "dispersion": {
       "available": true,
       "signal": "Credit dispersion (CCC-BB)",
-      "value": "1154 bps",
-      "value_bp": 1154,
+      "value": "1150 bps",
+      "value_bp": 1150,
       "grade": "gray",
-      "reason": "CCC-BB 1154bps (99th percentile of 786 days since 2023-12-12, z 2.0). 20d 23.",
+      "reason": "CCC-BB 1150bps (99th percentile of 784 days since 2023-12-15, z 2.0). 20d 20.",
       "trend": "worsening ↑",
       "calibration": {
-        "current_bps": 1154,
-        "pctile_1y": 97.3,
-        "pctile_5y": 99.1,
+        "current_bps": 1150,
+        "pctile_1y": 96.2,
+        "pctile_5y": 98.7,
         "z_252d": 2.0,
         "distribution_5y": {
           "min": 529,
@@ -103,12 +102,12 @@
           "p25": 660,
           "median": 719,
           "p75": 768,
-          "p90": 875,
+          "p90": 878,
           "max": 1190
         },
-        "n_days": 786,
-        "window_start": "2023-12-12",
-        "window_end": "2026-12-10",
+        "n_days": 784,
+        "window_start": "2023-12-15",
+        "window_end": "2026-12-11",
         "window_note": "pctile_5y and distribution_5y keep the names the dashboard already reads. The numbers are the full FRED sample still on file, not a five-year window."
       },
       "interpretation": "BROADENING. CCC and BB are both widening, so stress is climbing from the weakest junk into better junk. BB's level is elevated, but investment-grade spreads are calm, so this stays BROADENING and is not called SYSTEMIC. The high-yield minus investment-grade gap is widening.",
@@ -116,14 +115,14 @@
       "alerts_enabled": false,
       "alert": false,
       "raw": {
-        "bb_oas": 227,
-        "ccc_oas": 1381,
-        "ccc_bb": 1154,
-        "ccc_bb_5d": 8,
-        "ccc_bb_20d": 23,
+        "bb_oas": 230,
+        "ccc_oas": 1380,
+        "ccc_bb": 1150,
+        "ccc_bb_5d": 2,
+        "ccc_bb_20d": 20,
         "bb_20d": 44,
-        "ccc_20d": 67,
-        "hy_20d": 56
+        "ccc_20d": 64,
+        "hy_20d": 57
       }
     }
   }
