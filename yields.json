@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:32:44.573679+00:00",
+  "updatedAt": "2026-12-18T15:42:11.277630+00:00",
   "days": 60,
   "story_version": 3,
   "summary": "As of December 16, 2026, junk-bond spreads are 3.89 percentage points, +0.24 percentage points over five trading days, and the junk-versus-safe gap is 2.86 percentage points. VIX is 23.77 and the 3-month VIX is 24.51, so near-term fear is below the 3-month reading. The Nasdaq-100 is -15.9 percent from its trailing high, semiconductors are -18.0 percent versus their 200-day average, and 53 percent of the 30-name list is above its own 200-day average.",
@@ -12,8 +12,8 @@
     "BAMLC0A0CM": "2026-12-16",
     "BAMLH0A1HYBB": "2026-12-16",
     "BAMLH0A3HYC": "2026-12-16",
-    "VIXCLS": "2026-12-16",
-    "VXVCLS": "2026-12-16"
+    "VIXCLS": "2026-12-17",
+    "VXVCLS": "2026-12-17"
   },
   "breadth_note": "Breadth is the share of a fixed 30-name large-cap list whose close that day is above its own 200-day average. A name with no print that day is left out. The number is not copied forward onto a later date.",
   "rows": [
