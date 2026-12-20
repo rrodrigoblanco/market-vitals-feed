@@ -1,7 +1,7 @@
 {
   "status": "error",
   "fail_job": true,
-  "last_attempt": "2026-12-20T08:55:55Z",
+  "last_attempt": "2026-12-20T19:05:51Z",
   "last_success": null,
   "run_date": "2026-12-20",
   "run_timezone": "America/New_York",
@@ -77,7 +77,7 @@
     "WRESBAL"
   ],
   "errors": [
-    "credit: could not read the latest FRED date (BAMLH0A0HYM2: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A1HYBB: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A3HYC: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLC0A0CM: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A0HYM2EY: GET failed after 4 tries: HTTP Error 403: Forbidden; DGS10: GET failed after 4 tries: HTTP Error 403: Forbidden; DGS30: GET failed after 4 tries: HTTP Error 403: Forbidden)",
+    "credit: could not read the latest FRED date (BAMLH0A0HYM2: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A1HYBB: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A3HYC: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLC0A0CM: GET failed after 4 tries: HTTP Error 403: Forbidden; DGS10: GET failed after 4 tries: HTTP Error 403: Forbidden; DGS30: GET failed after 4 tries: HTTP Error 403: Forbidden)",
     "oil: could not read the latest FRED date (DCOILBRENTEU: GET failed after 4 tries: HTTP Error 403: Forbidden; DCOILWTICO: GET failed after 4 tries: HTTP Error 403: Forbidden; DHOILNYH: GET failed after 4 tries: HTTP Error 403: Forbidden; DGS30: GET failed after 4 tries: HTTP Error 403: Forbidden; T5YIE: GET failed after 4 tries: HTTP Error 403: Forbidden)",
     "yields: could not read the latest FRED date (BAMLH0A0HYM2: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLC0A0CM: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A1HYBB: GET failed after 4 tries: HTTP Error 403: Forbidden; BAMLH0A3HYC: GET failed after 4 tries: HTTP Error 403: Forbidden; VIXCLS: GET failed after 4 tries: HTTP Error 403: Forbidden; VXVCLS: GET failed after 4 tries: HTTP Error 403: Forbidden)"
   ],
