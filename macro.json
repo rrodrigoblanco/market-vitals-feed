@@ -1,21 +1,21 @@
 {
   "story_version": 3,
-  "summary": "As of December 18, 2026, junk-bond spreads are 3.65 percentage points, -0.15 percentage points over five trading days, and the junk-versus-safe gap is 2.68 percentage points. VIX is 17.39 and the 3-month VIX is 20.29, so near-term fear is below the 3-month reading. The Nasdaq-100 is -10.8 percent from its trailing high, semiconductors are -10.9 percent versus their 200-day average, and 67 percent of the 30-name list is above its own 200-day average.",
+  "summary": "As of December 21, 2026, junk-bond spreads are 3.57 percentage points, -0.28 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.00 and the 3-month VIX is 19.89, so near-term fear is below the 3-month reading. The Nasdaq-100 is -10.8 percent from its trailing high, semiconductors are -11.9 percent versus their 200-day average, and 63 percent of the 30-name list is above its own 200-day average.",
   "what_would_change_this": "The headline would leave risk-on if junk spreads reached 4.50 percentage points, near-term volatility rose above the 3-month reading by more than half a point, or the Nasdaq-100 fell more than 10 percent below its trailing high.",
-  "what_the_tape_is_saying": "As of December 18, 2026, junk-bond spreads are 3.65 percentage points and are down 0.15 percentage points over five trading days. Investment-grade spreads are down 0.02 percentage points over those same five trading days. The CCC-minus-BB gap is 11.32 percentage points. Of the 0.11 percentage-point move in the all-in junk yield, 0.15 was the credit spread and 0.04 was Treasury rates. The 10-year yield is 4.98 percent as of December 18, 2026 and the 30-year is 5.37 percent as of December 18, 2026, a gap of 0.39 percentage points. Brent is 88.41 dollars a barrel as of December 21, 2026 (+4.28 percent over five trading days), and the curve is backwardation. The 5-year inflation breakeven is 2.13 percent as of December 21, 2026, up 0.06 percentage points over five observations. The 10-year real yield is 2.84 percent as of December 18, 2026. The broad dollar index is 125.88 as of December 18, 2026, +2.35 index points over 20 observations. VIX is 17.39 as of December 18, 2026. The Fed balance sheet is 6.75 trillion dollars as of December 16, 2026, up 8 billion dollars over the latest four weekly observations. Reserve balances are 3.00 trillion dollars as of December 16, 2026, up 16 billion dollars over the latest four weekly observations. Overnight reverse repo is 0.296 billion dollars as of December 21, 2026, down 0.036 billion over the latest four observations.",
+  "what_the_tape_is_saying": "As of December 21, 2026, junk-bond spreads are 3.57 percentage points and are down 0.28 percentage points over five trading days. Investment-grade spreads are down 0.05 percentage points over those same five trading days. The CCC-minus-BB gap is 11.32 percentage points. Of the 0.13 percentage-point move in the all-in junk yield, 0.28 was the credit spread and 0.15 was Treasury rates. The 10-year yield is 4.98 percent as of December 18, 2026 and the 30-year is 5.37 percent as of December 18, 2026, a gap of 0.39 percentage points. Brent is 88.41 dollars a barrel as of December 21, 2026 (+4.28 percent over five trading days), and the curve is backwardation. The 5-year inflation breakeven is 2.13 percent as of December 21, 2026, up 0.06 percentage points over five observations. The 10-year real yield is 2.84 percent as of December 18, 2026. The broad dollar index is 125.88 as of December 18, 2026, +2.35 index points over 20 observations. VIX is 17.00 as of December 21, 2026. The Fed balance sheet is 6.75 trillion dollars as of December 16, 2026, up 8 billion dollars over the latest four weekly observations. Reserve balances are 3.00 trillion dollars as of December 16, 2026, up 16 billion dollars over the latest four weekly observations. Overnight reverse repo is 0.296 billion dollars as of December 21, 2026, down 0.036 billion over the latest four observations.",
   "official_as_of": {
-    "HY_OAS": "2026-12-18",
-    "VIX": "2026-12-18",
-    "QQQ": "2026-12-18",
-    "BAMLH0A0HYM2": "2026-12-18",
-    "BAMLC0A0CM": "2026-12-18",
-    "BAMLH0A1HYBB": "2026-12-18",
-    "BAMLH0A3HYC": "2026-12-18",
-    "VIXCLS": "2026-12-18",
-    "VXVCLS": "2026-12-18"
+    "HY_OAS": "2026-12-21",
+    "VIX": "2026-12-21",
+    "QQQ": "2026-12-21",
+    "BAMLH0A0HYM2": "2026-12-21",
+    "BAMLC0A0CM": "2026-12-21",
+    "BAMLH0A1HYBB": "2026-12-21",
+    "BAMLH0A3HYC": "2026-12-21",
+    "VIXCLS": "2026-12-21",
+    "VXVCLS": "2026-12-21"
   },
   "macro": {
-    "updatedAt": "2026-12-22T02:28:46.547761+00:00",
+    "updatedAt": "2026-12-22T18:31:11.742259+00:00",
     "regime": "GROWTH SCARE",
     "risk_lr": 0.5,
     "headline": "GROWTH SCARE — 2 red, 1 watch",
@@ -23,21 +23,21 @@
     "signals": [
       {
         "signal": "Credit (HY OAS)",
-        "value": "365 bps",
+        "value": "357 bps",
         "grade": "watch",
         "reason": "Junk-bond spreads are no longer low.",
         "trend": "improving ↓"
       },
       {
         "signal": "Credit speed (5-day)",
-        "value": "-15 bps",
+        "value": "-28 bps",
         "grade": "green",
         "reason": "Credit speed is quiet.",
         "trend": "improving ↓"
       },
       {
         "signal": "Contagion (HY-IG)",
-        "value": "268 bps",
+        "value": "261 bps",
         "grade": "green",
         "reason": "Junk-vs-safe gap normal — not spreading.",
         "trend": "improving ↓"
@@ -58,26 +58,26 @@
       },
       {
         "signal": "Breadth",
-        "value": "67%",
+        "value": "63%",
         "grade": "green",
-        "reason": "67% of the 30-name list is above its own 200-day average.",
+        "reason": "63% of the 30-name list is above its own 200-day average.",
         "trend": "improving ↓"
       },
       {
         "signal": "Semis vs trend",
-        "value": "-11%",
+        "value": "-12%",
         "grade": "red",
         "reason": "Semis are below their 200-day average.",
         "trend": "improving ↓"
       }
     ],
     "raw": {
-      "hy_oas": 365,
-      "hy_ig": 268,
-      "vix_slope": -2.9,
+      "hy_oas": 357,
+      "hy_ig": 261,
+      "vix_slope": -2.89,
       "qqq_dd": -0.108,
-      "breadth": 0.667,
-      "smh_vs_200dma": -0.109
+      "breadth": 0.633,
+      "smh_vs_200dma": -0.119
     },
     "alerts": [
       "Nasdaq drawdown is RED",
@@ -89,25 +89,25 @@
       "value": "1132 bps",
       "value_bp": 1132,
       "grade": "green",
-      "reason": "CCC-BB 1132bps (97th percentile of 784 days since 2023-12-22, z 1.8). 20d -41.",
+      "reason": "CCC-BB 1132bps (97th percentile of 784 days since 2023-12-26, z 1.7). 20d -36.",
       "trend": "improving ↓",
       "calibration": {
         "current_bps": 1132,
         "pctile_1y": 90.8,
         "pctile_5y": 96.9,
-        "z_252d": 1.8,
+        "z_252d": 1.7,
         "distribution_5y": {
           "min": 529,
           "p10": 568,
           "p25": 660,
           "median": 720,
           "p75": 770,
-          "p90": 897,
+          "p90": 899,
           "max": 1190
         },
         "n_days": 784,
-        "window_start": "2023-12-22",
-        "window_end": "2026-12-18",
+        "window_start": "2023-12-26",
+        "window_end": "2026-12-21",
         "window_note": "pctile_5y and distribution_5y keep the names the dashboard already reads. The numbers are the full FRED sample still on file, not a five-year window."
       },
       "interpretation": "CALM. BB, CCC, and investment grade are not widening enough to trip the concentrated, broadening, or systemic rules. The high-yield minus investment-grade gap is not widening on these thresholds.",
@@ -115,14 +115,14 @@
       "alerts_enabled": false,
       "alert": false,
       "raw": {
-        "bb_oas": 217,
-        "ccc_oas": 1349,
+        "bb_oas": 210,
+        "ccc_oas": 1342,
         "ccc_bb": 1132,
-        "ccc_bb_5d": -18,
-        "ccc_bb_20d": -41,
-        "bb_20d": -12,
-        "ccc_20d": -53,
-        "hy_20d": -11
+        "ccc_bb_5d": -6,
+        "ccc_bb_20d": -36,
+        "bb_20d": -9,
+        "ccc_20d": -45,
+        "hy_20d": -6
       }
     }
   }
