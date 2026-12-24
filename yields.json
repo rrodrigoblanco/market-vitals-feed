@@ -1,36 +1,22 @@
 {
-  "updatedAt": "2026-12-24T01:00:34.536487+00:00",
+  "updatedAt": "2026-12-24T18:04:48.496852+00:00",
   "days": 60,
   "story_version": 3,
-  "summary": "As of December 22, 2026, junk-bond spreads are 3.58 percentage points, -0.33 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.35 and the 3-month VIX is 20.13, so near-term fear is below the 3-month reading. The Nasdaq-100 is -11.9 percent from its trailing high, semiconductors are -16.1 percent versus their 200-day average, and 70 percent of the 30-name list is above its own 200-day average.",
+  "summary": "As of December 23, 2026, junk-bond spreads are 3.55 percentage points, -0.34 percentage points over five trading days, and the junk-versus-safe gap is 2.59 percentage points. VIX is 15.68 and the 3-month VIX is 19.16, so near-term fear is below the 3-month reading. The Nasdaq-100 is -10.8 percent from its trailing high, semiconductors are -14.6 percent versus their 200-day average, and 70 percent of the 30-name list is above its own 200-day average.",
   "what_would_change_this": "The latest row would turn to GROWTH SCARE if the Nasdaq-100 closed more than 10 percent below its trailing high while junk spreads stayed under 6 percentage points, and it would turn to RISK-OFF if junk spreads reached 6 percentage points or VIX reached 35.",
   "official_as_of": {
-    "HY_OAS": "2026-12-22",
-    "VIX": "2026-12-22",
-    "QQQ": "2026-12-22",
-    "BAMLH0A0HYM2": "2026-12-22",
-    "BAMLC0A0CM": "2026-12-22",
-    "BAMLH0A1HYBB": "2026-12-22",
-    "BAMLH0A3HYC": "2026-12-22",
-    "VIXCLS": "2026-12-22",
-    "VXVCLS": "2026-12-22"
+    "HY_OAS": "2026-12-23",
+    "VIX": "2026-12-23",
+    "QQQ": "2026-12-23",
+    "BAMLH0A0HYM2": "2026-12-23",
+    "BAMLC0A0CM": "2026-12-23",
+    "BAMLH0A1HYBB": "2026-12-23",
+    "BAMLH0A3HYC": "2026-12-23",
+    "VIXCLS": "2026-12-23",
+    "VXVCLS": "2026-12-23"
   },
   "breadth_note": "Breadth is the share of a fixed 30-name large-cap list whose close that day is above its own 200-day average. A name with no print that day is left out. The number is not copied forward onto a later date.",
   "rows": [
-    {
-      "date": "2026-09-29",
-      "HY_OAS": 308,
-      "IG_OAS": 84,
-      "HY_IG": 224,
-      "dHY_5d": 40,
-      "VIX": 16.04,
-      "VIX3M": 18.09,
-      "VIX_slope": -2.05,
-      "QQQ_DD": -0.013,
-      "SMH_200d": 0.225,
-      "Breadth": 0.667,
-      "REGIME": "RISK-ON"
-    },
     {
       "date": "2026-09-30",
       "HY_OAS": 312,
@@ -854,6 +840,20 @@
       "VIX_slope": -2.78,
       "QQQ_DD": -0.119,
       "SMH_200d": -0.161,
+      "Breadth": 0.7,
+      "REGIME": "GROWTH SCARE"
+    },
+    {
+      "date": "2026-12-23",
+      "HY_OAS": 355,
+      "IG_OAS": 96,
+      "HY_IG": 259,
+      "dHY_5d": -34,
+      "VIX": 15.68,
+      "VIX3M": 19.16,
+      "VIX_slope": -3.48,
+      "QQQ_DD": -0.108,
+      "SMH_200d": -0.146,
       "Breadth": 0.7,
       "REGIME": "GROWTH SCARE"
     }
