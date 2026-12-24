@@ -1,12 +1,12 @@
 {
   "story_version": 3,
-  "summary": "As of December 21, 2026, junk-bond spreads are 3.57 percentage points, -0.28 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.00 and the 3-month VIX is 19.89, so near-term fear is below the 3-month reading. The Nasdaq-100 is -10.8 percent from its trailing high, semiconductors are -11.9 percent versus their 200-day average, and 63 percent of the 30-name list is above its own 200-day average.",
+  "summary": "As of December 22, 2026, junk-bond spreads are 3.58 percentage points, -0.33 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.35 and the 3-month VIX is 20.13, so near-term fear is below the 3-month reading. The Nasdaq-100 is -11.9 percent from its trailing high, semiconductors are -16.1 percent versus their 200-day average, and 70 percent of the 30-name list is above its own 200-day average.",
   "what_would_change_this": "The headline would leave risk-on if junk spreads reached 4.50 percentage points, near-term volatility rose above the 3-month reading by more than half a point, or the Nasdaq-100 fell more than 10 percent below its trailing high.",
-  "what_the_tape_is_saying": "As of December 22, 2026, junk-bond spreads are 3.58 percentage points and are down 0.33 percentage points over five trading days. Investment-grade spreads are down 0.06 percentage points over those same five trading days. The CCC-minus-BB gap is 11.30 percentage points. Of the 0.16 percentage-point move in the all-in junk yield, 0.33 was the credit spread and 0.17 was Treasury rates. The 10-year yield is 5.02 percent as of December 21, 2026 and the 30-year is 5.41 percent as of December 21, 2026, a gap of 0.39 percentage points. Brent is 88.56 dollars a barrel as of December 23, 2026 (+2.76 percent over five trading days), and the curve is an unpublished curve shape. The 5-year inflation breakeven is 2.16 percent as of December 22, 2026, up 0.13 percentage points over five observations. The 10-year real yield is 2.87 percent as of December 21, 2026. The broad dollar index is 125.88 as of December 18, 2026, +2.35 index points over 20 observations. VIX is 17.35 as of December 22, 2026. The Fed balance sheet is 6.75 trillion dollars as of December 16, 2026, up 8 billion dollars over the latest four weekly observations. Reserve balances are 3.00 trillion dollars as of December 16, 2026, up 16 billion dollars over the latest four weekly observations. Overnight reverse repo is 0.262 billion dollars as of December 22, 2026, down 9.6 billion over the latest four observations.",
+  "what_the_tape_is_saying": "As of December 22, 2026, junk-bond spreads are 3.58 percentage points and are down 0.33 percentage points over five trading days. Investment-grade spreads are down 0.06 percentage points over those same five trading days. The CCC-minus-BB gap is 11.30 percentage points. Of the 0.16 percentage-point move in the all-in junk yield, 0.33 was the credit spread and 0.17 was Treasury rates. The 10-year yield is 5.02 percent as of December 22, 2026 and the 30-year is 5.41 percent as of December 22, 2026, a gap of 0.39 percentage points. Brent is 88.29 dollars a barrel as of December 23, 2026 (+2.45 percent over five trading days), and the curve is an unpublished curve shape. The 5-year inflation breakeven is 2.18 percent as of December 23, 2026, up 0.11 percentage points over five observations. The 10-year real yield is 2.86 percent as of December 22, 2026. The broad dollar index is 125.88 as of December 18, 2026, +2.35 index points over 20 observations. VIX is 17.35 as of December 22, 2026. The Fed balance sheet is 6.75 trillion dollars as of December 16, 2026, up 8 billion dollars over the latest four weekly observations. Reserve balances are 3.00 trillion dollars as of December 16, 2026, up 16 billion dollars over the latest four weekly observations. Overnight reverse repo is 1.4 billion dollars as of December 23, 2026, down 18 billion over the latest four observations.",
   "official_as_of": {
-    "HY_OAS": "2026-12-21",
-    "VIX": "2026-12-21",
-    "QQQ": "2026-12-21",
+    "HY_OAS": "2026-12-22",
+    "VIX": "2026-12-22",
+    "QQQ": "2026-12-22",
     "BAMLH0A0HYM2": "2026-12-22",
     "BAMLC0A0CM": "2026-12-22",
     "BAMLH0A1HYBB": "2026-12-22",
@@ -15,7 +15,7 @@
     "VXVCLS": "2026-12-22"
   },
   "macro": {
-    "updatedAt": "2026-12-23T18:25:51.991129+00:00",
+    "updatedAt": "2026-12-24T01:00:34.536487+00:00",
     "regime": "GROWTH SCARE",
     "risk_lr": 0.5,
     "headline": "GROWTH SCARE — 2 red, 1 watch",
@@ -23,14 +23,14 @@
     "signals": [
       {
         "signal": "Credit (HY OAS)",
-        "value": "357 bps",
+        "value": "358 bps",
         "grade": "watch",
         "reason": "Junk-bond spreads are no longer low.",
         "trend": "improving ↓"
       },
       {
         "signal": "Credit speed (5-day)",
-        "value": "-28 bps",
+        "value": "-33 bps",
         "grade": "green",
         "reason": "Credit speed is quiet.",
         "trend": "improving ↓"
@@ -44,40 +44,40 @@
       },
       {
         "signal": "Volatility shape",
-        "value": "slope -2.9",
+        "value": "slope -2.8",
         "grade": "green",
         "reason": "Near-term fear below 3-month — calm.",
         "trend": "improving ↓"
       },
       {
         "signal": "Nasdaq drawdown",
-        "value": "-10.8%",
+        "value": "-11.9%",
         "grade": "red",
         "reason": "Nasdaq is off its high.",
         "trend": "improving ↓"
       },
       {
         "signal": "Breadth",
-        "value": "63%",
+        "value": "70%",
         "grade": "green",
-        "reason": "63% of the 30-name list is above its own 200-day average.",
+        "reason": "70% of the 30-name list is above its own 200-day average.",
         "trend": "improving ↓"
       },
       {
         "signal": "Semis vs trend",
-        "value": "-12%",
+        "value": "-16%",
         "grade": "red",
         "reason": "Semis are below their 200-day average.",
         "trend": "improving ↓"
       }
     ],
     "raw": {
-      "hy_oas": 357,
+      "hy_oas": 358,
       "hy_ig": 261,
-      "vix_slope": -2.89,
-      "qqq_dd": -0.108,
-      "breadth": 0.633,
-      "smh_vs_200dma": -0.119
+      "vix_slope": -2.78,
+      "qqq_dd": -0.119,
+      "breadth": 0.7,
+      "smh_vs_200dma": -0.161
     },
     "alerts": [
       "Nasdaq drawdown is RED",

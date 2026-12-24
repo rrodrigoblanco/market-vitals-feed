@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T18:25:51.991129+00:00",
+  "updatedAt": "2026-12-24T01:00:34.536487+00:00",
   "days": 60,
   "story_version": 3,
-  "summary": "As of December 21, 2026, junk-bond spreads are 3.57 percentage points, -0.28 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.00 and the 3-month VIX is 19.89, so near-term fear is below the 3-month reading. The Nasdaq-100 is -10.8 percent from its trailing high, semiconductors are -11.9 percent versus their 200-day average, and 63 percent of the 30-name list is above its own 200-day average.",
+  "summary": "As of December 22, 2026, junk-bond spreads are 3.58 percentage points, -0.33 percentage points over five trading days, and the junk-versus-safe gap is 2.61 percentage points. VIX is 17.35 and the 3-month VIX is 20.13, so near-term fear is below the 3-month reading. The Nasdaq-100 is -11.9 percent from its trailing high, semiconductors are -16.1 percent versus their 200-day average, and 70 percent of the 30-name list is above its own 200-day average.",
   "what_would_change_this": "The latest row would turn to GROWTH SCARE if the Nasdaq-100 closed more than 10 percent below its trailing high while junk spreads stayed under 6 percentage points, and it would turn to RISK-OFF if junk spreads reached 6 percentage points or VIX reached 35.",
   "official_as_of": {
-    "HY_OAS": "2026-12-21",
-    "VIX": "2026-12-21",
-    "QQQ": "2026-12-21",
+    "HY_OAS": "2026-12-22",
+    "VIX": "2026-12-22",
+    "QQQ": "2026-12-22",
     "BAMLH0A0HYM2": "2026-12-22",
     "BAMLC0A0CM": "2026-12-22",
     "BAMLH0A1HYBB": "2026-12-22",
@@ -17,20 +17,6 @@
   },
   "breadth_note": "Breadth is the share of a fixed 30-name large-cap list whose close that day is above its own 200-day average. A name with no print that day is left out. The number is not copied forward onto a later date.",
   "rows": [
-    {
-      "date": "2026-09-28",
-      "HY_OAS": 302,
-      "IG_OAS": 83,
-      "HY_IG": 219,
-      "dHY_5d": 36,
-      "VIX": 16.07,
-      "VIX3M": 18.23,
-      "VIX_slope": -2.16,
-      "QQQ_DD": -0.015,
-      "SMH_200d": 0.214,
-      "Breadth": 0.7,
-      "REGIME": "RISK-ON"
-    },
     {
       "date": "2026-09-29",
       "HY_OAS": 308,
@@ -855,6 +841,20 @@
       "QQQ_DD": -0.108,
       "SMH_200d": -0.119,
       "Breadth": 0.633,
+      "REGIME": "GROWTH SCARE"
+    },
+    {
+      "date": "2026-12-22",
+      "HY_OAS": 358,
+      "IG_OAS": 97,
+      "HY_IG": 261,
+      "dHY_5d": -33,
+      "VIX": 17.35,
+      "VIX3M": 20.13,
+      "VIX_slope": -2.78,
+      "QQQ_DD": -0.119,
+      "SMH_200d": -0.161,
+      "Breadth": 0.7,
       "REGIME": "GROWTH SCARE"
     }
   ]

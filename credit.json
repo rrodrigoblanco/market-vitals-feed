@@ -10,11 +10,11 @@
     "BAMLH0A3HYC": "2026-12-22",
     "BAMLC0A0CM": "2026-12-22",
     "BAMLH0A0HYM2EY": "2026-12-22",
-    "DGS10": "2026-12-21",
-    "DGS30": "2026-12-21",
-    "DGS5": "2026-12-21"
+    "DGS10": "2026-12-22",
+    "DGS30": "2026-12-22",
+    "DGS5": "2026-12-22"
   },
-  "generated_at": "2026-12-23T18:25:46Z",
+  "generated_at": "2026-12-24T01:00:28Z",
   "run_date": "2026-12-23",
   "run_timezone": "America/New_York",
   "description": "Credit monitor rebuilt from FRED. Each value keeps the observation date FRED published. Nothing is copied forward onto a newer date.",
@@ -295,9 +295,24 @@
           "unit": "bp"
         },
         "spread_share_of_yield_move": 2.063,
-        "dgs5_change": null,
-        "dgs10_change": null,
-        "dgs30_change": null,
+        "dgs5_change": {
+          "value": 20,
+          "unit": "bp",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-22"
+        },
+        "dgs10_change": {
+          "value": 18,
+          "unit": "bp",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-22"
+        },
+        "dgs30_change": {
+          "value": 17,
+          "unit": "bp",
+          "from_date": "2026-12-15",
+          "to_date": "2026-12-22"
+        },
         "note": "Treasury part = all-in yield change minus spread change, both in basis points. It will not exactly equal the 5-year, 10-year, or 30-year move. Those are shown beside it."
       },
       "20d": {
@@ -317,9 +332,24 @@
           "unit": "bp"
         },
         "spread_share_of_yield_move": 4.667,
-        "dgs5_change": null,
-        "dgs10_change": null,
-        "dgs30_change": null,
+        "dgs5_change": {
+          "value": 17,
+          "unit": "bp",
+          "from_date": "2026-11-24",
+          "to_date": "2026-12-22"
+        },
+        "dgs10_change": {
+          "value": 11,
+          "unit": "bp",
+          "from_date": "2026-11-24",
+          "to_date": "2026-12-22"
+        },
+        "dgs30_change": {
+          "value": 11,
+          "unit": "bp",
+          "from_date": "2026-11-24",
+          "to_date": "2026-12-22"
+        },
         "note": "Treasury part = all-in yield change minus spread change, both in basis points. It will not exactly equal the 5-year, 10-year, or 30-year move. Those are shown beside it."
       },
       "3m": {
@@ -339,9 +369,24 @@
           "unit": "bp"
         },
         "spread_share_of_yield_move": 0.968,
-        "dgs5_change": null,
-        "dgs10_change": null,
-        "dgs30_change": null,
+        "dgs5_change": {
+          "value": 3,
+          "unit": "bp",
+          "from_date": "2026-09-22",
+          "to_date": "2026-12-22"
+        },
+        "dgs10_change": {
+          "value": 6,
+          "unit": "bp",
+          "from_date": "2026-09-22",
+          "to_date": "2026-12-22"
+        },
+        "dgs30_change": {
+          "value": 12,
+          "unit": "bp",
+          "from_date": "2026-09-22",
+          "to_date": "2026-12-22"
+        },
         "note": "Treasury part = all-in yield change minus spread change, both in basis points. It will not exactly equal the 5-year, 10-year, or 30-year move. Those are shown beside it."
       }
     }
@@ -808,27 +853,27 @@
       "plain_english": "US 10-year government yield. Shown beside the credit spread, not inside it.",
       "value": 5.02,
       "unit": "percent",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "stale": false,
-      "business_days_old": 2,
-      "n_observations": 16227,
+      "business_days_old": 1,
+      "n_observations": 16228,
       "history_start": "1962-01-02",
       "change_1d": {
-        "value": 4,
+        "value": 0,
         "unit": "bp",
-        "from_date": "2026-12-18",
-        "to_date": "2026-12-21",
-        "from_value": 4.98,
+        "from_date": "2026-12-21",
+        "to_date": "2026-12-22",
+        "from_value": 5.02,
         "to_value": 5.02,
         "observations_back": 1,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
       },
       "change_5d": {
-        "value": 16,
+        "value": 18,
         "unit": "bp",
-        "from_date": "2026-12-14",
-        "to_date": "2026-12-21",
-        "from_value": 4.86,
+        "from_date": "2026-12-15",
+        "to_date": "2026-12-22",
+        "from_value": 4.84,
         "to_value": 5.02,
         "observations_back": 5,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
@@ -836,8 +881,8 @@
       "change_20d": {
         "value": 10,
         "unit": "bp",
-        "from_date": "2026-11-20",
-        "to_date": "2026-12-21",
+        "from_date": "2026-11-23",
+        "to_date": "2026-12-22",
         "from_value": 4.92,
         "to_value": 5.02,
         "observations_back": 20,
@@ -846,13 +891,13 @@
       "change_3m": {
         "value": 6,
         "unit": "bp",
-        "from_date": "2026-09-21",
-        "to_date": "2026-12-21",
+        "from_date": "2026-09-22",
+        "to_date": "2026-12-22",
         "from_value": 4.96,
         "to_value": 5.02,
         "observations_back": null,
         "calendar_months": 3,
-        "target_date": "2026-09-21",
+        "target_date": "2026-09-22",
         "note": "Compared with the last real print on or before the same calendar day this many months earlier. No fill-in if that exact day was missing."
       },
       "percentile_available": {
@@ -860,16 +905,16 @@
         "unit": "percentile",
         "window_label": "available_history",
         "window_start": "1962-01-02",
-        "window_end": "2026-12-21",
-        "n_days": 16227,
+        "window_end": "2026-12-22",
+        "n_days": 16228,
         "note": "Share of observations in this window that were at or below the latest value. The window is the dates and the count shown here. It is not a 5-year window."
       },
       "percentile_1y": {
         "value": 88,
         "unit": "percentile",
         "window_label": "trailing_1y",
-        "window_start": "2025-12-22",
-        "window_end": "2026-12-21",
+        "window_start": "2025-12-23",
+        "window_end": "2026-12-22",
         "n_days": 250,
         "note": "Trailing year: observations after the day one year before as_of. This is a 1-year window, not a 5-year window."
       },
@@ -882,17 +927,17 @@
       "plain_english": "US 30-year government yield.",
       "value": 5.41,
       "unit": "percent",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "stale": false,
-      "business_days_old": 2,
-      "n_observations": 12457,
+      "business_days_old": 1,
+      "n_observations": 12458,
       "history_start": "1977-02-15",
       "change_1d": {
-        "value": 4,
+        "value": 0,
         "unit": "bp",
-        "from_date": "2026-12-18",
-        "to_date": "2026-12-21",
-        "from_value": 5.37,
+        "from_date": "2026-12-21",
+        "to_date": "2026-12-22",
+        "from_value": 5.41,
         "to_value": 5.41,
         "observations_back": 1,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
@@ -900,19 +945,19 @@
       "change_5d": {
         "value": 17,
         "unit": "bp",
-        "from_date": "2026-12-14",
-        "to_date": "2026-12-21",
+        "from_date": "2026-12-15",
+        "to_date": "2026-12-22",
         "from_value": 5.24,
         "to_value": 5.41,
         "observations_back": 5,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
       },
       "change_20d": {
-        "value": 10,
+        "value": 12,
         "unit": "bp",
-        "from_date": "2026-11-20",
-        "to_date": "2026-12-21",
-        "from_value": 5.31,
+        "from_date": "2026-11-23",
+        "to_date": "2026-12-22",
+        "from_value": 5.29,
         "to_value": 5.41,
         "observations_back": 20,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
@@ -920,13 +965,13 @@
       "change_3m": {
         "value": 12,
         "unit": "bp",
-        "from_date": "2026-09-21",
-        "to_date": "2026-12-21",
+        "from_date": "2026-09-22",
+        "to_date": "2026-12-22",
         "from_value": 5.29,
         "to_value": 5.41,
         "observations_back": null,
         "calendar_months": 3,
-        "target_date": "2026-09-21",
+        "target_date": "2026-09-22",
         "note": "Compared with the last real print on or before the same calendar day this many months earlier. No fill-in if that exact day was missing."
       },
       "percentile_available": {
@@ -934,16 +979,16 @@
         "unit": "percentile",
         "window_label": "available_history",
         "window_start": "1977-02-15",
-        "window_end": "2026-12-21",
-        "n_days": 12457,
+        "window_end": "2026-12-22",
+        "n_days": 12458,
         "note": "Share of observations in this window that were at or below the latest value. The window is the dates and the count shown here. It is not a 5-year window."
       },
       "percentile_1y": {
         "value": 90,
         "unit": "percentile",
         "window_label": "trailing_1y",
-        "window_start": "2025-12-22",
-        "window_end": "2026-12-21",
+        "window_start": "2025-12-23",
+        "window_end": "2026-12-22",
         "n_days": 250,
         "note": "Trailing year: observations after the day one year before as_of. This is a 1-year window, not a 5-year window."
       },
@@ -956,37 +1001,37 @@
       "plain_english": "US 5-year government yield. High-yield bonds often move with medium-term Treasuries. The yield-versus-spread split below does not copy this number; it is context.",
       "value": 4.86,
       "unit": "percent",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "stale": false,
-      "business_days_old": 2,
-      "n_observations": 16227,
+      "business_days_old": 1,
+      "n_observations": 16228,
       "history_start": "1962-01-02",
       "change_1d": {
-        "value": 4,
+        "value": 0,
         "unit": "bp",
-        "from_date": "2026-12-18",
-        "to_date": "2026-12-21",
-        "from_value": 4.82,
+        "from_date": "2026-12-21",
+        "to_date": "2026-12-22",
+        "from_value": 4.86,
         "to_value": 4.86,
         "observations_back": 1,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
       },
       "change_5d": {
-        "value": 16,
+        "value": 20,
         "unit": "bp",
-        "from_date": "2026-12-14",
-        "to_date": "2026-12-21",
-        "from_value": 4.7,
+        "from_date": "2026-12-15",
+        "to_date": "2026-12-22",
+        "from_value": 4.66,
         "to_value": 4.86,
         "observations_back": 5,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
       },
       "change_20d": {
-        "value": 15,
+        "value": 12,
         "unit": "bp",
-        "from_date": "2026-11-20",
-        "to_date": "2026-12-21",
-        "from_value": 4.71,
+        "from_date": "2026-11-23",
+        "to_date": "2026-12-22",
+        "from_value": 4.74,
         "to_value": 4.86,
         "observations_back": 20,
         "note": "Compared with that many earlier real observations of this series. Not a calendar-day count, and not a copied-forward value."
@@ -994,30 +1039,30 @@
       "change_3m": {
         "value": 3,
         "unit": "bp",
-        "from_date": "2026-09-21",
-        "to_date": "2026-12-21",
+        "from_date": "2026-09-22",
+        "to_date": "2026-12-22",
         "from_value": 4.83,
         "to_value": 4.86,
         "observations_back": null,
         "calendar_months": 3,
-        "target_date": "2026-09-21",
+        "target_date": "2026-09-22",
         "note": "Compared with the last real print on or before the same calendar day this many months earlier. No fill-in if that exact day was missing."
       },
       "percentile_available": {
-        "value": 46.8,
+        "value": 46.9,
         "unit": "percentile",
         "window_label": "available_history",
         "window_start": "1962-01-02",
-        "window_end": "2026-12-21",
-        "n_days": 16227,
+        "window_end": "2026-12-22",
+        "n_days": 16228,
         "note": "Share of observations in this window that were at or below the latest value. The window is the dates and the count shown here. It is not a 5-year window."
       },
       "percentile_1y": {
         "value": 88.8,
         "unit": "percentile",
         "window_label": "trailing_1y",
-        "window_start": "2025-12-22",
-        "window_end": "2026-12-21",
+        "window_start": "2025-12-23",
+        "window_end": "2026-12-22",
         "n_days": 250,
         "note": "Trailing year: observations after the day one year before as_of. This is a 1-year window, not a 5-year window."
       },
@@ -12978,9 +13023,9 @@
       "ccc_bb": 1130,
       "hy_ig": 261,
       "hy_yield": 8.41,
-      "dgs5": null,
-      "dgs10": null,
-      "dgs30": null,
+      "dgs5": 4.86,
+      "dgs10": 5.02,
+      "dgs30": 5.41,
       "hy_oas_chg_5d": -33,
       "hy_oas_accel_5d": -64
     }
