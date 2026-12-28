@@ -1,78 +1,82 @@
 {
-  "updatedAt": "2026-12-21T21:56:18.907662+00:00",
+  "updatedAt": "2026-12-28T23:37:43.719329+00:00",
   "rates_usd_per_hr": {
     "B200": {
-      "low": 5.98,
-      "typical": 8.99,
-      "source": "Low is RunPod Community Cloud at $5.98. Typical is the median of on-demand listings from the named providers: Lambda $7.69, Nebius $8.50, RunPod Secure $8.99, Together $9.29, CoreWeave $14.38 (8-GPU node divided by 8). Sources: https://dev.to/frasertests/runpod-review-2026-what-a-gpu-actually-costs-you-and-who-its-for-3k3o, https://agentpedia.codes/blog/gpu-hourly-prices-h100-h200-b200-compared, https://cloudgpuhub.com/providers/lambda-labs/. Wider market floor is about $4.89, per https://fastgpu.co/blog/cheapest-b200-cloud-gpu-prices-2027 (28 providers, 19 Dec 2026). No GB200 per-GPU on-demand price was found."
+      "low": 7.69,
+      "typical": 8.5,
+      "source": "Low is Lambda's on-demand 8x HGX B200 rate, per cloudspress.com/ai/gpu-hour-prices and aliteq.com/gpu-cloud-rental-pricing-coreweave-nebius-lambda-crusoe (Dec 18-25, 2026). Typical is the median on-demand B200 price for the week of Dec 14, 2026 per gomining.com/blog/gpu-rental-prices. It matches the Nebius list price of $8.50. Other on-demand rates: RunPod Secure $8.99, CoreWeave $14.38 (8-GPU node $115.04 divided by 8). Spot rates: CoreWeave $5.01 and Together AI $4.65. Vast.ai B200 was about $7.50 floor on Nov 16 (markaicode.com), which is older than this week. GB200 NVL72 self-serve at CoreWeave is about $13.77 per GPU-hour per everymegawatt.com."
     },
     "H200": {
       "low": 3.59,
-      "typical": 5.4,
-      "source": "Low is RunPod Community Cloud at $3.59, checked 16 Dec. Vast.ai H200 listings were about $3.47 to $4.67 on one undated live feed (https://tensorfare.com/providers/vastai). Typical is $5.40 (Nebius), in the middle of RunPod Secure $5.29, Together $5.99 and CoreWeave $8.14. Sources: https://computeprices.com/providers/runpod, https://justinmckelvey.com/blog/coreweave-pricing, https://agentpedia.codes/blog/gpu-hourly-prices-h100-h200-b200-compared"
+      "typical": 4.77,
+      "source": "Low is RunPod Community Cloud at $3.59 per gpuwerk.com and shattered.io (Dec 2026). Typical is the median on-demand H200 price for the week of Dec 14, 2026 per gomining.com/blog/gpu-rental-prices. On-demand list prices: RunPod Secure $5.29, Nebius $5.40, CoreWeave $8.14. Lambda does not list H200. Spot: CoreWeave $2.96, Nebius preemptible about $2.10-2.39. No Together AI H200 rate was found."
     },
     "H100": {
       "low": 1.73,
-      "typical": 4.5,
-      "source": "Low is the Vast.ai H100 SXM marketplace floor, $1.73 on 4 Dec 2026 (https://sites.google.com/view/the-gentle-draft/cheapest-cloud-gpu-is-vast-ais-1-73-h100-actually-available-what-does-a). Typical is $4.50 (Nebius), in the middle of Together $3.99, RunPod Secure $4.39, Lambda $4.59 and CoreWeave $8.07. Sources: https://cloudgpuhub.com/providers/lambda-labs/, https://computeprices.com/providers/nebius, https://justinmckelvey.com/blog/coreweave-pricing"
+      "typical": 3.67,
+      "source": "Low is the Vast.ai marketplace floor for an H100 SXM offer on Dec 4, 2026 (sites.google.com/view/the-gentle-draft). Typical is the median on-demand H100 price for the week of Dec 14, 2026 per gomining.com/blog/gpu-rental-prices. On-demand list prices: RunPod SXM $4.39, Lambda 8x $4.59, Nebius $4.50, Together AI about $3.99 (Dec 3), CoreWeave $8.07. Spot and index readings: CoreWeave spot $2.78; Ornn OCPI-H100 $2.63 on Dec 20 (data.ornn.com); Silicon Data about $3.17-3.19."
     },
     "A100_80GB": {
-      "low": 0.41,
-      "typical": 3.19,
-      "source": "Low is the Vast.ai A100 SXM4 80GB spot floor, $0.41 in a 3 Dec 2026 scrape (https://altstreet.investments/tools/gpu/gpu-price-comparison). Typical is the median of on-demand listings: RunPod Secure $2.19, Lambda 8x $3.19, CoreWeave $4.24. RunPod Community is $1.39. Nebius and Together list no A100. Sources: https://cloudgpuhub.com/providers/lambda-labs/, https://justinmckelvey.com/blog/coreweave-pricing, https://runpod.io pricing via https://brandmediaworks.com/insights/runpod-pricing"
+      "low": 0.47,
+      "typical": 2.07,
+      "source": "Low is the Vast.ai A100 80GB PCIe floor on Dec 25, 2026 (typical Vast price about $0.87), per aliteq.com/a100-price. Typical is the median across 13 clouds, each at its cheapest version, per the same page. RunPod Secure is $2.09 PCIe and $2.19 SXM (runpod.io/gpu-models/a100). RunPod Community is $1.19-1.39. Lambda 8x is $3.19 (neoxis.ai, Dec 21). CoreWeave is up to $4.24. Nebius does not list A100."
     },
     "L40S": {
-      "low": 0.2,
-      "typical": 1.55,
-      "source": "Low is the Vast.ai spot floor, $0.20 in the 3 Dec 2026 scrape. Vast.ai's on-demand floor is about $0.47 (https://markaicode.com/pricing/vast-ai-pricing/). Typical is $1.55 (Nebius, from price), in the middle of RunPod Secure $1.09 and CoreWeave $3.30. RunPod Community is $0.79. Sources: https://altstreet.investments/tools/gpu/gpu-price-comparison, https://computeprices.com/providers/nebius, https://justinmckelvey.com/blog/coreweave-pricing"
+      "low": 0.6,
+      "typical": 1.09,
+      "source": "Low is the bottom of the Vast.ai range of about $0.60-0.87, per freakyjolly.com/l40s-cloud-price-2026 (Dec 2026). Typical is RunPod Secure at $1.09 (RunPod Community is $0.79). Nebius is from $1.55 on-demand (neoxis.ai, Dec 21). No Lambda, CoreWeave or Together AI L40S rate was found."
     }
   },
   "ratios": {
-    "B200_A100": 2.82,
-    "H100_A100": 1.41,
-    "B200_H100": 2.0,
-    "A100_absolute": 3.19
+    "B200_A100": 4.11,
+    "H100_A100": 1.77,
+    "B200_H100": 2.32,
+    "A100_absolute": 2.07
   },
   "depreciation_notes": [
     {
-      "company": "MSFT, GOOGL, AMZN, META, ORCL",
-      "change": "No change to server or GPU useful-life assumptions was found in the last ~90 days. One tracker reports none in 10-Ks or 10-Qs filed after 5 May 2026. Current lives: Microsoft 2-6 years, Alphabet and Oracle 6 years, Meta 5-5.5 years (most at 5.5), Amazon a subset at 5 years. The most recent quantified changes date from 2025: Meta extended to 5.5 years (cut depreciation by $2.92B) and Amazon shortened a subset from 6 to 5 years.",
-      "source": "https://www.useluminix.com/reports/industry-analysis/gpu-depreciation-debate"
+      "company": "MSFT, GOOGL, AMZN, META, ORCL (collectively)",
+      "change": "No change found in the last ~90 days. One source reports no new server or GPU useful-life changes in 10-Ks or 10-Qs filed after May 5, 2026. Stated lives: Microsoft 2-6 years (10-K filed Jul 29, 2026), Alphabet 6 years, Oracle 6 years, Amazon 5-6 years (a subset was cut from 6 to 5 years effective Jan 2025), Meta 5-5.5 years (most at 5.5).",
+      "source": "https://www.useluminix.com/reports/industry-analysis/gpu-depreciation-debate ; https://rillor.com/insights/gpu-depreciation-and-useful-life/report"
+    },
+    {
+      "company": "Oracle",
+      "change": "The Q1 FY2027 earnings release (Sept 2026) disclosed no new useful-life change. Depreciation was $3.16B versus $1.35B a year earlier, which is growth in the asset base rather than a policy change. The source says the 10-Q still needs to be checked.",
+      "source": "https://kaikei-media.github.io/en/o/t3-d8/"
     },
     {
       "company": "CoreWeave",
-      "change": "Still depreciates servers, GPUs included, over 6 years. No change found in the last 90 days.",
-      "source": "https://haink.org/knowledge/insights/gpu-depreciation"
+      "change": "No change found. The 10-K filed Mar 2, 2026 states a 6-year life for technology equipment.",
+      "source": "https://rillor.com/insights/gpu-depreciation-and-useful-life/report"
     },
     {
-      "company": "Nebius (not in the requested list, shown for context)",
-      "change": "Extended server and network useful life from 4 to 5 years effective January 2026, which is outside the 90-day window. Projected to cut 2026 depreciation by about $167.6M.",
-      "source": "https://www.useluminix.com/reports/industry-analysis/gpu-depreciation-debate"
-    },
-    {
-      "company": "Sector context",
-      "change": "Banks that lend against GPUs reportedly underwrite them over 3-4 years, shorter than the 5-6 year book lives. An American Compute analysis estimates that moving about $668B of servers to a 5-year life would add about $21B a year of depreciation.",
-      "source": "https://haink.org/knowledge/insights/gpu-depreciation; https://www.amcompute.com/insights/hyperscaler-roic-and-gpu-depreciation"
+      "company": "Nebius (peer, not in requested list)",
+      "change": "Lengthened server and network equipment life from 4 to 5 years effective Jan 1, 2026. This is outside the 90-day window. It lowers expected 2026 depreciation by about $167.6M.",
+      "source": "https://www.exent.ai/resources/gpu-depreciation-debate"
     }
   ],
   "credit_notes": [
     {
-      "note": "CoreWeave closed a Meta-contract-backed GPU term loan of up to $4.35B at about 7.4% implied yield (SOFR + 300 bp), rated investment grade. Orders reportedly topped $10B. The loan priced below CoreWeave's 7.9% weighted average cost of debt at the end of Q3 2026.",
-      "source": "https://www.thecerbatgem.com/2026/12/18/coreweave-nasdaq-crwv-secures-up-to-4-35-billion-in-contract-backed-financing.html; https://www.tokenpost.com/news/business/67734"
+      "note": "CoreWeave's 9.625% 2032 unsecured notes traded below 75 cents on the dollar in late November 2026, a yield near 16.7%. The 9% 2031 bonds hit record lows with a yield near 18% around Nov 26-28.",
+      "source": "https://www.cenetcapital.com/blog/coreweave-debt ; https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18"
     },
     {
-      "note": "CoreWeave's unsecured bonds are much weaker. The 9.75% 2031 bond yielded 16.57% on 1 Dec. Reuters reported yields around 17.5% on 2 Dec, after spreads widened about 557 bp over three months. Bloomberg reported about 15% by 4 Dec.",
-      "source": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html; https://srivaths.substack.com/p/the-chips-have-better-credit"
+      "note": "Reuters reported that median spreads on four CoreWeave unsecured bonds widened by about 557bp over three months, pushing yields to about 17.5% on Dec 2. By Dec 4, Bloomberg reported unsecured yields near 15%.",
+      "source": "https://srivaths.substack.com/p/the-chips-have-better-credit"
     },
     {
-      "note": "CoreWeave's 5-year CDS traded at about 1,294 bp on 15 Dec 2026 (Oracle about 376 bp), up 149 bp despite the new loan.",
-      "source": "https://www.amcompute.com/blog/coreweave-and-oracle-cds"
+      "note": "CoreWeave priced a $4.35B GPU-backed loan tied to a Meta contract at about 7.4%, with more than $10B of orders. That is roughly half the yield on its unsecured bonds.",
+      "source": "https://srivaths.substack.com/p/the-chips-have-better-credit"
     },
     {
-      "note": "AI chip-backed debt outstanding or committed is estimated at about $232B by mid-December 2026 (FT calculations cited by a secondary source), almost all raised in 2026. The market is split: secured, contract-backed GPU debt prices near investment grade while unsecured bonds trade at distressed yields.",
-      "source": "https://www.useluminix.com/reports/market-research/ed-zitron-ai-bubble-thesis/source/8"
+      "note": "CoreWeave's GPU-backed delayed-draw term loans still trade at or near par and cost 6-9%. One fund reportedly marks a tranche at 76.7% of face. S&P expects only a 10-30% recovery for unsecured bondholders in a default.",
+      "source": "https://www.nylim.com/mackay-shields/insights/stress-at-the-edge"
+    },
+    {
+      "note": "Banks that lend against GPUs reportedly underwrite them over 3-4 years, shorter than the 5-6 year book lives used by the large owners.",
+      "source": "https://haink.org/knowledge/insights/gpu-depreciation"
     }
   ],
-  "commentary": "Per-GPU prices rose in December. CoreWeave's on-demand node prices jumped about 31% from November, and Crusoe, Lambda and RunPod raised rates. That is the opposite of a collapsing waterfall for H100 and B200. The waterfall is steep, though. Vast.ai floors sit well below list prices: about $1.73 for H100, about $0.41 for A100 and about $0.20 for L40S (spot). Older Ampere and Ada capacity still clears at low rates but has little pricing power, and these low rates mark where marginal inference and batch capacity trades. No major hyperscaler has changed its 5-6 year useful lives in the last ~90 days, and Burry-style critics still argue those lives overstate economic life. Credit markets are separating GPU assets backed by an investment-grade offtaker (about 7.4%) from CoreWeave's unsecured corporate credit (about 15-17%), which suggests lenders trust contracted cash flows more than resale values.",
+  "commentary": "Dispersion is the main finding. Marketplace floors are well under list prices: A100 80GB is about $0.47-0.87 on Vast.ai against $2.09 on RunPod, and H100 is about $1.73 on Vast.ai against $4.39-8.07 list. Posted on-demand prices rose through late 2026 (the H100 median is up about 10% in 90 days, and CoreWeave and Nebius raised list prices), while transaction-based indexes such as Ornn's H100 index at about $2.63 are softer. Hopper and Ampere therefore still earn money but sit well below Blackwell, so the waterfall is orderly rather than collapsing. Booked useful lives (5-6 years) are unchanged and longer than the 3-4 years lenders underwrite. CoreWeave's unsecured bonds (about 15-18% yields) are priced as distressed, while GPU loans backed by investment-grade contracts trade near par, so the credit risk is in the corporate parent and not in the contracted GPU collateral.",
   "alerts_enabled": false
 }
